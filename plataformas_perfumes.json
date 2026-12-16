@@ -21,12 +21,12 @@
  "https://perfumesprodigo.cl": null,
  "https://www.ohparfums.cl": null,
  "https://sairam.cl": "sitemap",
- "https://perfumeschic.cl": "woo",
+ "https://perfumeschic.cl": null,
  "https://www.eliteperfumes.cl": "shopify",
  "https://yauras.cl": "shopify",
  "https://maisonniche.cl": "shopify",
- "https://santiagoperfumes.cl": "woo",
- "https://perfumesneroli.cl": "woo",
+ "https://santiagoperfumes.cl": null,
+ "https://perfumesneroli.cl": null,
  "https://www.cruzyvalencia.cl": "sitemap",
  "https://misticaperfumes.cl": "shopify",
  "https://dperfumes.cl": "woo",
@@ -34,7 +34,7 @@
  "https://lacasadelperfume.cl": "sitemap",
  "https://joyperfumes.cl": "sitemap",
  "https://laperfumeriaonline.cl": "sitemap",
- "https://mperfumes.cl": "sitemap",
+ "https://mperfumes.cl": null,
  "https://www.ofertaperfumes.cl": "shopify",
  "_fallos": {
   "https://www.parfums.cl": "2026-12-08",
@@ -44,10 +44,11 @@
   "https://www.sallybeauty.cl": "2026-12-08",
   "https://www.ohparfums.cl": "2026-12-13",
   "https://alishaperfumes.cl": "2026-12-12",
-  "https://theperfumeshop.cl": "2026-12-12"
+  "https://theperfumeshop.cl": "2026-12-12",
+  "https://perfumesprodigo.cl": "2026-12-16"
  },
  "_offsets": {
-  "https://aromachil.cl": 96,
+  "https://aromachil.cl": 136,
   "https://perfumesprodigo.cl": 60,
   "https://www.ohparfums.cl": 11,
   "https://sairam.cl": 9360,
