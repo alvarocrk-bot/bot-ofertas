@@ -21,7 +21,7 @@
  "https://perfumesprodigo.cl": null,
  "https://www.ohparfums.cl": null,
  "https://sairam.cl": "sitemap",
- "https://perfumeschic.cl": null,
+ "https://perfumeschic.cl": "woo",
  "https://www.eliteperfumes.cl": "shopify",
  "https://yauras.cl": "shopify",
  "https://maisonniche.cl": "shopify",
@@ -43,7 +43,11 @@
   "https://www.preunic.cl": "2026-12-17",
   "https://www.sallybeauty.cl": "2026-12-17",
   "https://www.ohparfums.cl": "2026-12-13",
-  "https://perfumesprodigo.cl": "2026-12-16"
+  "https://perfumesprodigo.cl": "2026-12-16",
+  "https://www.chileperfume.cl": "2026-12-19",
+  "https://www.zonaperfumes.cl": "2026-12-19",
+  "https://perfumesneroli.cl": "2026-12-19",
+  "https://mperfumes.cl": "2026-12-19"
  },
  "_offsets": {
   "https://aromachil.cl": 69,
